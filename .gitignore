@@ -1,0 +1,12 @@
+.env
+.env.*
+node_modules/
+*.db
+*.sqlite
+*.sqlite3
+cookies.txt
+new_cookies.txt
+*_cookies.txt
+*.log
+.DS_Store
+Thumbs.db
